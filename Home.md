@@ -1,0 +1,4 @@
+Welcome to the MissionPlannerGNSSPerturbationProfileSimulation wiki!
+This repository contains the synchronized cross-layer telemetry dataset for Standardized GNSS Resilience Testing for UAV Autopilot Systems using ArduPilot MissionPlanner.
+
+Developed at CANDEL (Cyber Aviation and Network Defense Lab), Embry-Riddle Aeronautical University (Daytona Beach, FL), this framework bridges the gap between raw GNSS signal manipulation and vehicle-level flight dynamics. It provides a standardized 5-stage perturbation methodology to evaluate cross-layer fault propagation from navigation sensor inputs down to physical actuator outputs.
